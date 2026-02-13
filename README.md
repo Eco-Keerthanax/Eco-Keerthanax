@@ -1,16 +1,13 @@
-## Hi there 👋
+### 👋 Hi, I'm Keerthana
 
-<!--
-**Eco-Keerthanax/Eco-Keerthanax** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Environmental Engineer | Sustainability Specialist | Subject Matter Expert (SME)**
 
-Here are some ideas to get you started:
+- 🔭 **I’m currently working on:** Environmental Impact Assessments (EIA) and Corporate Sustainability Reporting (BRSR/GRI).
+- 🌱 **I’m currently focusing on:** AI Alignment for the Environmental Sciences—bridging the gap between machine learning and ecological accuracy.
+- 👯 **I’m looking to contribute to:** Scientific data validation, ecological data annotation, and fact-checking climate-related AI outputs.
+- 💬 **Ask me about:** Biodiversity conservation, Environmental Reporting, climate change mitigation strategies, and the nuances of environmental corporate communication.
+- 📫 **How to reach me:** [Insert your LinkedIn Link or Email here]
+- ⚡ **Fun fact:** I've spent nearly 5 years translating complex ecosystem data into actionable sustainability strategies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+*“Dedicated to ensuring that the future of AI is built on scientifically sound environmental data.”*
